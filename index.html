@@ -1047,11 +1047,11 @@ html[data-theme=dark] .hist li span,html[data-theme=dark] .hist time{color:#c5cd
 const API_URL = "https://script.google.com/macros/s/AKfycbx7XjsnAoHGpr87SuHOXMGUOoDe2EcE4IA0BptZpcfnRSLaU0ZN2f7PwC9--NDce0L_/exec";
 /* ========================================================================= */
 
-const APP_VER="1.7.1";
+const APP_VER="1.7.2";
 const FOOT=`<footer class="foot"><b>Christmas Hub</b><span>Official App of GPIA Blessings Yogyakarta</span><small>Version ${APP_VER}</small></footer>`;
 const KAT=["Konsumsi","Acara","Dekorasi","PAW / Musik","Perkap","Pembicara & Tamu","Sound","Multimedia","Dokumentasi","Keamanan","Usher","Usaha dana","Lain-lain"];
 const SUMBER=["Persembahan Natal","Usaha dana","Donasi / sponsor","Lain-lain"];
-const SEKSI=["Inti","Acara","PAW","Perkap","Sound","Konsumsi","Keamanan","Dekorasi","Multimedia","Dokumentasi","Usher"];
+const SEKSI=["Ketua Acara","Acara","Praise & Worship","Perkap","Sound","Konsumsi","Keamanan","Dekorasi","Multimedia","Dokumentasi","Usher"];
 const PERAN=["Ketua Panitia","Wakil Ketua","Sekretaris","Bendahara","Koordinator","Anggota"];
 const PAL=["#4f6bd8","#c9a227","#2f9e77","#9b59b6","#e07a3f","#3aa0c8","#d6457a","#7b8a3a","#a0522d","#5c7cfa","#b8860b","#868e96"];
 const colorOf=k=>{let i=KAT.indexOf(k);if(i<0){i=0;for(const c of String(k))i=(i*31+c.charCodeAt(0))>>>0}return PAL[i%PAL.length]};
