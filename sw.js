@@ -1,6 +1,6 @@
 // Christmas Hub — service worker.
 // Menyimpan tampilan aplikasi supaya cepat dibuka, dan menampilkan notifikasi dari server walau aplikasi ditutup.
-const CACHE = 'christmas-hub-v23';
+const CACHE = 'christmas-hub-v28';
 const API = 'https://script.google.com/macros/s/AKfycbx7XjsnAoHGpr87SuHOXMGUOoDe2EcE4IA0BptZpcfnRSLaU0ZN2f7PwC9--NDce0L_/exec';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'favicon-32.png', 'icon-maskable-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
